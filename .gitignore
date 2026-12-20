@@ -1,0 +1,8 @@
+*-bak
+*-backups/
+_autosave-*
+*.lck
+fp-info-cache
+~$*.docx
+.DS_Store
+Thumbs.db
